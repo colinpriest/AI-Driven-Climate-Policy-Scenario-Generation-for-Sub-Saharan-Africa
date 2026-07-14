@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+*.env
+*.key
+
+# Original research paper (copyrighted material, not ours to redistribute)
+paper/
+
+# Authors' cloned repo (has its own license/repo; re-clone per README)
+cpsg_repo/
+
+# Python environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Large generated artifacts
+chroma_db/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Evaluation checkpoint files (redundant with final CSVs)
+*.partial.csv
